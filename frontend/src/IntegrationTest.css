@@ -1,0 +1,80 @@
+/* Page Centering */
+.it-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card Box */
+.it-card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  width: 420px;
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Title */
+.it-title {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Button */
+.it-btn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  margin: 10px;
+}
+
+/* Primary Button */
+.it-btn-primary {
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+  color: white;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(221, 36, 118, 0.3);
+}
+
+.it-btn-primary:hover {
+  background: linear-gradient(90deg, #dd2476, #ff512f);
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(221, 36, 118, 0.4);
+}
+
+/* Status Message */
+.it-status {
+  margin-top: 15px;
+  font-style: italic;
+  color: #444;
+}
+
+/* API Result */
+.it-result {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f7f7f7;
+  border-left: 4px solid #6a11cb;
+  border-radius: 8px;
+  text-align: left;
+  font-size: 14px;
+  color: #222;
+  max-height: 200px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
